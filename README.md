@@ -1,21 +1,34 @@
 # John Finnerty
 
-Christchurch, New Zealand software developer and technology consultant building practical web tools, automation workflows, project notes, and small-business technology systems.
+Christchurch, New Zealand software developer and technology consultant building practical web tools, Android prototypes, automation workflows, project notes, and small-business technology systems.
 
-Current public project surfaces:
+- [Portfolio and project hub](https://finnerty.me/)
+- [Technology consulting](https://www.johnfinnerty.co.nz/)
+- [Personal profile](https://johnfinnerty.nz/)
+- [Source archive](https://finnerty.me/git/)
 
-- Portfolio hub: https://finnerty.me/
-- Consulting site: https://www.johnfinnerty.co.nz/
-- Personal profile: https://johnfinnerty.nz/
-- Source archive: https://finnerty.me/git/
+## Current project focus
 
-I use GitHub as a profile and project-discovery surface. Current source snapshots and project notes are maintained on my owned sites while this account is kept intentionally lightweight.
+### Salience
+
+Salience is a private Android prototype exploring low-friction personal check-ins, calm interface wording, and local-first design thinking. The public material documents interface decisions and prototype states; it does not present Salience as a medical product, treatment tool, public service, or app-store release.
+
+- [Salience project notes on GitHub](https://github.com/JF-NZ/salience-project-notes)
+- [Salience project page on finnerty.me](https://finnerty.me/projects/salience.html)
 
 ## Selected work
 
-- Cookr: https://finnerty.me/projects/cookr.html
-- Care Finder Aotearoa: https://finnerty.me/projects/care-finder-aotearoa.html
-- NZ Live Radio: https://finnerty.me/projects/nz-live-radio.html
-- NZ Political Promise Tracker: https://finnerty.me/projects/nz-political-promise-tracker.html
-- Project Jaunt: https://finnerty.me/projects/project-jaunt.html
-- Code Red Aotearoa: https://finnerty.me/projects/code-red-aotearoa.html
+| Project | Current public reference |
+| --- | --- |
+| Cookr | [Cooking-planning project note](https://finnerty.me/projects/cookr.html) |
+| Care Finder Aotearoa | [Healthcare-directory project note](https://finnerty.me/projects/care-finder-aotearoa.html) |
+| NZ Live Radio | [New Zealand radio-directory project note](https://finnerty.me/projects/nz-live-radio.html) |
+| RTL Radio | [SDR and radio-monitoring project note](https://finnerty.me/projects/rtl-radio.html) |
+| APAA | [Public-data archive reference](https://finnerty.me/apaa/) |
+| Salience | [Private Android prototype notes](https://github.com/JF-NZ/salience-project-notes) |
+
+## Working approach
+
+My public project pages focus on the problem being explored, the implementation evidence currently available, project status and limitations, and links back to the relevant owned source or project notes. Early-stage work is labelled as such rather than presented as a launched product.
+
+For project context and contact details, visit [finnerty.me](https://finnerty.me/) or [johnfinnerty.co.nz](https://www.johnfinnerty.co.nz/).
