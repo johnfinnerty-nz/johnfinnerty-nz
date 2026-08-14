@@ -3,6 +3,7 @@
 Christchurch, New Zealand software developer and technology consultant building practical web tools, Android prototypes, automation workflows, project notes, and small-business technology systems.
 
 - [Portfolio and project hub](https://finnerty.me/)
+- [Selected projects](https://finnerty.me/projects/)
 - [Technology consulting](https://www.johnfinnerty.co.nz/)
 - [Personal profile](https://johnfinnerty.nz/)
 - [Source archive](https://finnerty.me/git/)
@@ -13,7 +14,7 @@ Christchurch, New Zealand software developer and technology consultant building 
 
 Salience is a private Android prototype exploring low-friction personal check-ins, calm interface wording, and local-first design thinking. The public material documents interface decisions and prototype states; it does not present Salience as a medical product, treatment tool, public service, or app-store release.
 
-- [Salience project notes on GitHub](https://github.com/JF-NZ/salience-project-notes)
+- [Salience project notes on GitHub](https://github.com/johnfinnerty-nz/salience-project-notes)
 - [Salience project page on finnerty.me](https://finnerty.me/projects/salience.html)
 
 ## Selected work
@@ -25,7 +26,7 @@ Salience is a private Android prototype exploring low-friction personal check-in
 | NZ Live Radio | [New Zealand radio-directory project note](https://finnerty.me/projects/nz-live-radio.html) |
 | RTL Radio | [SDR and radio-monitoring project note](https://finnerty.me/projects/rtl-radio.html) |
 | APAA | [Public-data archive reference](https://finnerty.me/apaa/) |
-| Salience | [Private Android prototype notes](https://github.com/JF-NZ/salience-project-notes) |
+| Salience | [Private Android prototype notes](https://github.com/johnfinnerty-nz/salience-project-notes) |
 
 ## Working approach
 
