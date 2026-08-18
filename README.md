@@ -1,6 +1,6 @@
 # John Finnerty
 
-Christchurch, New Zealand software developer and technology consultant building practical web tools, Android prototypes, automation workflows, project notes, and small-business technology systems.
+John Finnerty is a Christchurch, New Zealand software developer and technology consultant building practical web tools, Android prototypes, automation workflows, project notes, and small-business technology systems.
 
 - [Portfolio and project hub](https://finnerty.me/)
 - [Selected projects](https://finnerty.me/projects/)
@@ -16,6 +16,12 @@ Salience is a private Android prototype exploring low-friction personal check-in
 
 - [Salience project notes on GitHub](https://github.com/johnfinnerty-nz/salience-project-notes)
 - [Salience project page on finnerty.me](https://finnerty.me/projects/salience.html)
+
+## Public repositories
+
+- [PrintR](https://github.com/johnfinnerty-nz/PrintR) - Android-to-Windows local Wi-Fi printing project with pairing, printer controls, setup notes, and security documentation.
+- [Public Build Note Generator](https://github.com/johnfinnerty-nz/public-build-note-generator) - dependency-free browser utility for drafting evidence-aware project build notes.
+- [Salience source snapshot](https://github.com/johnfinnerty-nz/salience-source) - privacy-reviewed source snapshot for an in-development local-first Android and web prototype.
 
 ## Selected work
 
