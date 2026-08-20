@@ -4,6 +4,7 @@ John Finnerty is a Christchurch, New Zealand software developer and technology c
 
 - [Portfolio and project hub](https://finnerty.me/)
 - [Selected projects](https://finnerty.me/projects/)
+- [Selected project case studies](https://www.johnfinnerty.co.nz/projects.html)
 - [Technology consulting](https://www.johnfinnerty.co.nz/)
 - [Personal profile](https://johnfinnerty.nz/)
 - [Source archive](https://finnerty.me/git/)
@@ -33,6 +34,15 @@ Salience is a private Android prototype exploring low-friction personal check-in
 | RTL Radio | [SDR and radio-monitoring project note](https://finnerty.me/projects/rtl-radio.html) |
 | APAA | [Public-data archive reference](https://finnerty.me/apaa/) |
 | Salience | [Private Android prototype notes](https://github.com/johnfinnerty-nz/salience-project-notes) |
+
+## Main-site project case studies
+
+- [Care Finder Aotearoa case study](https://www.johnfinnerty.co.nz/projects/care-finder-aotearoa.html)
+- [Cookr case study](https://www.johnfinnerty.co.nz/projects/cookr.html)
+- [NZ Change Map case study](https://www.johnfinnerty.co.nz/projects/nz-change-map.html)
+- [NZ Political Promise Tracker case study](https://www.johnfinnerty.co.nz/projects/nz-political-promise-tracker.html)
+- [Project Jaunt case study](https://www.johnfinnerty.co.nz/projects/project-jaunt.html)
+- [Code Red Aotearoa case study](https://www.johnfinnerty.co.nz/projects/code-red-aotearoa.html)
 
 ## Working approach
 
