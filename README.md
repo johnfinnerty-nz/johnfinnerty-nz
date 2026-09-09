@@ -1,6 +1,6 @@
 # John Finnerty
 
-John Finnerty is a Christchurch, New Zealand software developer and technology consultant building practical web tools, Android prototypes, automation workflows, project notes, and small-business technology systems.
+John Finnerty is a Christchurch, New Zealand software developer and technology consultant building practical web tools, Android prototypes, automation workflows, project notes and small-business technology systems.
 
 - [Portfolio and project hub](https://finnerty.me/)
 - [Selected projects](https://finnerty.me/projects/)
@@ -13,23 +13,24 @@ John Finnerty is a Christchurch, New Zealand software developer and technology c
 
 ### Salience
 
-Salience is a private Android prototype exploring low-friction personal check-ins, calm interface wording, and local-first design thinking. The public material documents interface decisions and prototype states; it does not present Salience as a medical product, treatment tool, public service, or app-store release.
+Salience is a private Android prototype exploring low-friction personal check-ins, calm interface wording and local-first design thinking. The public material documents interface decisions and prototype states; it does not present Salience as a medical product, treatment tool, public service or app-store release.
 
 - [Salience project notes on GitHub](https://github.com/johnfinnerty-nz/salience-project-notes)
 - [Salience project page on finnerty.me](https://finnerty.me/projects/salience.html)
 
 ## Public repositories
 
-- [PrintR](https://github.com/johnfinnerty-nz/PrintR) - Android-to-Windows local Wi-Fi printing project with pairing, printer controls, setup notes, and security documentation.
+- [PrintR](https://github.com/johnfinnerty-nz/PrintR) - Android-to-Windows local Wi-Fi printing project with pairing, printer controls, setup notes and security documentation.
 - [Public Build Note Generator](https://github.com/johnfinnerty-nz/public-build-note-generator) - dependency-free browser utility for drafting evidence-aware project build notes.
 - [Salience source snapshot](https://github.com/johnfinnerty-nz/salience-source) - privacy-reviewed source snapshot for an in-development local-first Android and web prototype.
+- [Care Finder source](https://github.com/johnfinnerty-nz/healthcare-finder-nz) - an in-development New Zealand support-information prototype exploring clearer first steps to established services. Public source and [project notes](https://finnerty.me/projects/care-finder-aotearoa.html) document the work; it is not a clinical or official service.
 
 ## Selected work
 
 | Project | Current public reference |
 | --- | --- |
 | Cookr | [Cooking-planning project note](https://finnerty.me/projects/cookr.html) |
-| Care Finder Aotearoa | [Healthcare-directory project note](https://finnerty.me/projects/care-finder-aotearoa.html) |
+| Care Finder Aotearoa | [Support-information prototype notes](https://finnerty.me/projects/care-finder-aotearoa.html) |
 | NZ Live Radio | [New Zealand radio-directory project note](https://finnerty.me/projects/nz-live-radio.html) |
 | RTL Radio | [SDR and radio-monitoring project note](https://finnerty.me/projects/rtl-radio.html) |
 | APAA | [Public-data archive reference](https://finnerty.me/apaa/) |
@@ -46,6 +47,6 @@ Salience is a private Android prototype exploring low-friction personal check-in
 
 ## Working approach
 
-My public project pages focus on the problem being explored, the implementation evidence currently available, project status and limitations, and links back to the relevant owned source or project notes. Early-stage work is labelled as such rather than presented as a launched product.
+My public project pages explain the problem being explored, the implementation evidence available and the current project status. They describe limitations and link to the relevant source or project notes. Early-stage work is labelled as such rather than presented as a launched product.
 
 For project context and contact details, visit [finnerty.me](https://finnerty.me/) or [johnfinnerty.co.nz](https://www.johnfinnerty.co.nz/).
