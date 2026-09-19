@@ -9,6 +9,16 @@ John Finnerty is a Christchurch, New Zealand software developer and technology c
 - [Personal profile](https://johnfinnerty.nz/)
 - [Source archive](https://finnerty.me/git/)
 
+## Selected open-source contributions
+
+Recent changes I contributed to other repositories, reviewed and merged by their maintainers. Merge dates are UTC.
+
+- [Node.js: QUIC write documentation](https://github.com/nodejs/node/pull/65947). Clarified asynchronous-write behaviour and backpressure guidance. Merged 15 September 2026.
+- [Sentry .NET: MongoDB sample configuration](https://github.com/getsentry/sentry-dotnet/pull/5551). Corrected OpenTelemetry sampling configuration in the MongoDB sample. Merged 9 September 2026.
+- [NASA-IMPACT VEDA documentation: sidebar link](https://github.com/NASA-IMPACT/veda-docs/pull/292). Corrected a quickstart notebook sidebar link. Merged 17 September 2026.
+
+These are individual code or documentation contributions, not employment, partnerships or endorsements. The linked pull requests show the exact scope and review history.
+
 ## Current project focus
 
 ### Salience
