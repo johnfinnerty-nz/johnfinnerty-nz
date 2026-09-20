@@ -28,9 +28,19 @@ Salience is a private Android prototype exploring low-friction personal check-in
 - [Salience project notes on GitHub](https://github.com/johnfinnerty-nz/salience-project-notes)
 - [Salience project page on finnerty.me](https://finnerty.me/projects/salience.html)
 
+### PrintR
+
+PrintR is my active local-network printing project for Android, Windows and Linux. The September 1.1 development work includes a desktop dashboard, document conversion and Android pairing over pinned HTTPS.
+
+- [Project evidence and real application screenshots](https://finnerty.me/projects/printr.html)
+- [Successful Windows, Linux and Android verification run](https://github.com/johnfinnerty-nz/PrintR/actions/runs/35485154742)
+- [Recorded validation and remaining release gates](https://github.com/johnfinnerty-nz/PrintR/blob/ded072d1000cb88eb6bebb2e663db08bacc552cf/docs/validation-1.1.0.md)
+
+I have also tested PrintR and confirmed it works on my own printer. That hands-on check is separate from the documented mock-mode screenshots and is not a claim of wider printer compatibility. As reviewed on 20 September 2026, 1.1 is development work and the last published GitHub release is 1.0.0.
+
 ## Public repositories
 
-- [PrintR](https://github.com/johnfinnerty-nz/PrintR) - Android-to-Windows local Wi-Fi printing project with pairing, printer controls, setup notes and security documentation.
+- [PrintR](https://github.com/johnfinnerty-nz/PrintR) - Android-to-Windows and Linux local-network printing project with real screenshots, test evidence, setup notes and security documentation.
 - [Public Build Note Generator](https://github.com/johnfinnerty-nz/public-build-note-generator) - dependency-free browser utility for drafting evidence-aware project build notes.
 - [Salience source snapshot](https://github.com/johnfinnerty-nz/salience-source) - privacy-reviewed source snapshot for an in-development local-first Android and web prototype.
 - [Care Finder source](https://github.com/johnfinnerty-nz/healthcare-finder-nz) - an in-development New Zealand support-information prototype exploring clearer first steps to established services. Public source and [project notes](https://finnerty.me/projects/care-finder-aotearoa.html) document the work; it is not a clinical or official service.
