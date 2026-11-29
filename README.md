@@ -13,13 +13,16 @@ John Finnerty is a Christchurch, New Zealand software developer and technology c
 
 Recent changes I contributed to other repositories, reviewed and merged by their maintainers. Merge dates are UTC.
 
-- [Node.js: QUIC write documentation](https://github.com/nodejs/node/pull/65947). Clarified asynchronous-write behaviour and backpressure guidance. Merged 15 September 2026.
+- [Node.js: QUIC write documentation](https://github.com/nodejs/node/pull/65947). Clarified asynchronous-write behaviour and backpressure guidance. Merged 15 September 2026. The Node.js [24.22.0 LTS](https://nodejs.org/en/blog/release/v24.22.0) and [26.10.0 Current](https://nodejs.org/en/blog/release/v26.10.0) release notes credit this change.
 - [Sentry .NET: MongoDB sample configuration](https://github.com/getsentry/sentry-dotnet/pull/5551). Corrected OpenTelemetry sampling configuration in the MongoDB sample. Merged 9 September 2026.
 - [NASA-IMPACT VEDA documentation: sidebar link](https://github.com/NASA-IMPACT/veda-docs/pull/292). Corrected a quickstart notebook sidebar link. Merged 17 September 2026.
 
 These are individual code or documentation contributions, not employment, partnerships or endorsements. The linked pull requests show the exact scope and review history.
 
 ## Current project focus
+
+- [A reversible CSV import](https://johnfinnerty.nz/reversible-csv-import.html) uses a fictional inventory to demonstrate review holds, scoped imports and rollback.
+- [What does a prototype prove?](https://finnerty.me/projects/evidence-patterns.html) pairs three public project examples with a worksheet for recording observations and limits.
 
 ### Salience
 
@@ -36,7 +39,7 @@ PrintR is my active local-network printing project for Android, Windows and Linu
 - [Successful Windows, Linux and Android verification run](https://github.com/johnfinnerty-nz/PrintR/actions/runs/35485154742)
 - [Recorded validation and remaining release gates](https://github.com/johnfinnerty-nz/PrintR/blob/ded072d1000cb88eb6bebb2e663db08bacc552cf/docs/validation-1.1.0.md)
 
-I have also tested PrintR and confirmed it works on my own printer. That hands-on check is separate from the documented mock-mode screenshots and is not a claim of wider printer compatibility. As reviewed on 20 September 2026, 1.1 is development work and the last published GitHub release is 1.0.0.
+I have also tested PrintR and confirmed it works on my own printer. That hands-on check is separate from the documented mock-mode screenshots and is not a claim of wider printer compatibility. The latest [PrintR Android release is 1.1.1](https://github.com/johnfinnerty-nz/PrintR/releases/tag/v1.1.1). The Windows and Linux agents remain at 1.1.0.
 
 ## Public repositories
 
