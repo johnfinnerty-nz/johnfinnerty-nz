@@ -18,7 +18,7 @@ These are individual code or documentation contributions, not employment, partne
 
 ## Current project focus
 
-- [A reversible CSV import](https://johnfinnerty.nz/reversible-csv-import.html) uses a fictional inventory to demonstrate review holds, scoped imports and rollback.
+- [A reversible CSV import](https://finnerty.me/reversible-csv-import.html) uses a fictional inventory to demonstrate review holds, scoped imports and rollback.
 - [What does a prototype prove?](https://finnerty.me/projects/evidence-patterns.html) pairs three public project examples with a worksheet for recording observations and limits.
 
 ### Salience
