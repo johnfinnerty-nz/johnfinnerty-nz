@@ -10,8 +10,8 @@ My current focus is [PrintR](https://github.com/johnfinnerty-nz/PrintR), a way t
 
 Recent changes I contributed to other repositories, reviewed and merged by their maintainers. Merge dates are UTC.
 
-- [Node.js: QUIC write documentation](https://github.com/nodejs/node/pull/65947). Clarified asynchronous-write behaviour and backpressure guidance. Merged 15 September 2026. The Node.js [24.22.0 LTS](https://nodejs.org/en/blog/release/v24.22.0) and [26.10.0 Current](https://nodejs.org/en/blog/release/v26.10.0) release notes credit this change.
-- [Sentry .NET: MongoDB sample configuration](https://github.com/getsentry/sentry-dotnet/pull/5551). Corrected OpenTelemetry sampling configuration in the MongoDB sample. Merged 9 September 2026.
+- [Node.js QUIC documentation](https://github.com/nodejs/node/pull/65947). I documented when flow control causes `writev()` to reject with `ERR_INVALID_STATE`. I also added an example that uses `ondrain()` to check whether to retry after `writeSync()` returns `false`. Merged 15 September 2026. [Archived Node.js change](https://archive.softwareheritage.org/swh:1:rev:fa10566e6f148ee2a14c26e437642bc21498b86a). The Node.js [24.22.0 LTS](https://nodejs.org/en/blog/release/v24.22.0) and [26.10.0](https://nodejs.org/en/blog/release/v26.10.0) release notes credit this change.
+- [Sentry .NET MongoDB sample](https://github.com/getsentry/sentry-dotnet/pull/5551). I removed the Sentry trace sampling setting from the sample and configured the OpenTelemetry tracer provider to sample every trace. Merged 9 September 2026. [Archived Sentry change](https://archive.softwareheritage.org/swh:1:rev:0004ef864fa79fb0090c715d68be2d31e7055192).
 - [NASA-IMPACT VEDA documentation: sidebar link](https://github.com/NASA-IMPACT/veda-docs/pull/292). Corrected a quickstart notebook sidebar link. Merged 17 September 2026.
 
 These are individual code or documentation contributions, not employment, partnerships or endorsements. The linked pull requests show the exact scope and review history.
