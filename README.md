@@ -1,13 +1,10 @@
 # John Finnerty
 
-John Finnerty is a Christchurch, New Zealand software developer and technology consultant building practical web tools, Android prototypes, automation workflows, project notes and small-business technology systems.
+I'm a software developer and technology consultant in Christchurch, New Zealand. I build Android and desktop tools and help New Zealand businesses with websites, email and connectivity.
 
-- [Portfolio and project hub](https://finnerty.me/)
-- [Selected projects](https://finnerty.me/projects/)
-- [Selected project case studies](https://www.johnfinnerty.co.nz/projects.html)
-- [Technology consulting](https://www.johnfinnerty.co.nz/)
-- [Personal profile](https://johnfinnerty.nz/)
-- [Source archive](https://finnerty.me/git/)
+My current focus is [PrintR](https://github.com/johnfinnerty-nz/PrintR), a way to print from Android through a Windows or Linux computer on the same network. [See the workflow and test results](https://finnerty.me/projects/printr.html).
+
+[About my work](https://www.johnfinnerty.co.nz/about-john-finnerty.html) · [Software projects](https://finnerty.me/projects/) · [Consulting case studies](https://www.johnfinnerty.co.nz/projects.html) · [Source archive](https://finnerty.me/git/)
 
 ## Selected open-source contributions
 
