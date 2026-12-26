@@ -2,7 +2,7 @@
 
 I'm a software developer and technology consultant in Christchurch, New Zealand. I build Android and desktop tools and help New Zealand businesses with websites, email and connectivity.
 
-My current focus is [PrintR](https://github.com/johnfinnerty-nz/PrintR), a way to print from Android through a Windows or Linux computer on the same network. [See the workflow and test results](https://finnerty.me/projects/printr.html).
+My current focus is [RustUse](https://github.com/johnfinnerty-nz/RustUse), a native Windows 11 computer-use daemon and MCP proxy built in Rust. [See the architecture and test notes](https://finnerty.me/projects/rustuse.html). I also build [PrintR](https://github.com/johnfinnerty-nz/PrintR) for local-network printing from Android through Windows or Linux.
 
 [About my work](https://www.johnfinnerty.co.nz/about-john-finnerty.html) · [Software projects](https://finnerty.me/projects/) · [Consulting case studies](https://www.johnfinnerty.co.nz/projects.html) · [Source archive](https://finnerty.me/git/)
 
@@ -12,7 +12,7 @@ Recent changes I contributed to other repositories, reviewed and merged by their
 
 - [Node.js QUIC documentation](https://github.com/nodejs/node/pull/65947). I documented when flow control causes `writev()` to reject with `ERR_INVALID_STATE`. I also added an example that uses `ondrain()` to check whether to retry after `writeSync()` returns `false`. Merged 15 September 2026. [Archived Node.js change](https://archive.softwareheritage.org/swh:1:rev:fa10566e6f148ee2a14c26e437642bc21498b86a). The Node.js [24.22.0 LTS](https://nodejs.org/en/blog/release/v24.22.0) and [26.10.0](https://nodejs.org/en/blog/release/v26.10.0) release notes credit this change.
 - [Sentry .NET MongoDB sample](https://github.com/getsentry/sentry-dotnet/pull/5551). I removed the Sentry trace sampling setting from the sample and configured the OpenTelemetry tracer provider to sample every trace. Merged 9 September 2026. [Archived Sentry change](https://archive.softwareheritage.org/swh:1:rev:0004ef864fa79fb0090c715d68be2d31e7055192).
-- [NASA-IMPACT VEDA documentation: sidebar link](https://github.com/NASA-IMPACT/veda-docs/pull/292). Corrected a quickstart notebook sidebar link. Merged 17 September 2026.
+- [VEDA documentation: sidebar link](https://github.com/team-odsi/veda-docs/pull/292). Corrected a quickstart notebook sidebar link. Merged 17 September 2026.
 
 These are individual code or documentation contributions, not employment, partnerships or endorsements. The linked pull requests show the exact scope and review history.
 
@@ -20,6 +20,14 @@ These are individual code or documentation contributions, not employment, partne
 
 - [A reversible CSV import](https://finnerty.me/reversible-csv-import.html) uses a fictional inventory to demonstrate review holds, scoped imports and rollback.
 - [What does a prototype prove?](https://finnerty.me/projects/evidence-patterns.html) pairs three public project examples with a worksheet for recording observations and limits.
+
+### RustUse
+
+RustUse is my native Windows 11 computer-use daemon (`win-agentd.exe`) and thin MCP stdio proxy (`win-agent-mcp.exe`) written in Rust. It keeps Direct3D11 screen capture, UI Automation, offline Windows OCR and a sandboxed QuickJS-NG engine warm in one process under the MIT licence.
+
+- [Architecture diagram and test evidence](https://finnerty.me/projects/rustuse.html)
+- [Public repository](https://github.com/johnfinnerty-nz/RustUse)
+- [RustUse v0.1.0 release archive and SHA256SUMS.txt](https://github.com/johnfinnerty-nz/RustUse/releases/tag/v0.1.0)
 
 ### Salience
 
@@ -40,6 +48,7 @@ I have also tested PrintR and confirmed it works on my own printer. That hands-o
 
 ## Public repositories
 
+- [RustUse](https://github.com/johnfinnerty-nz/RustUse) - native Windows 11 computer-use daemon and MCP stdio proxy in Rust (Direct3D11CaptureFramePool, UI Automation, offline WinRT OCR and QuickJS-NG).
 - [PrintR](https://github.com/johnfinnerty-nz/PrintR) - Android-to-Windows and Linux local-network printing project with real screenshots, test evidence, setup notes and security documentation.
 - [Public Build Note Generator](https://github.com/johnfinnerty-nz/public-build-note-generator) - dependency-free browser utility for drafting evidence-aware project build notes.
 - [Salience source snapshot](https://github.com/johnfinnerty-nz/salience-source) - privacy-reviewed source snapshot for an in-development local-first Android and web prototype.
@@ -49,6 +58,7 @@ I have also tested PrintR and confirmed it works on my own printer. That hands-o
 
 | Project | Current public reference |
 | --- | --- |
+| RustUse | [Architecture and test notes](https://finnerty.me/projects/rustuse.html) |
 | Cookr | [Cooking-planning project note](https://finnerty.me/projects/cookr.html) |
 | Care Finder Aotearoa | [Support-information prototype notes](https://finnerty.me/projects/care-finder-aotearoa.html) |
 | NZ Live Radio | [New Zealand radio-directory project note](https://finnerty.me/projects/nz-live-radio.html) |
